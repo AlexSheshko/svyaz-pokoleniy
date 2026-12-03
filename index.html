@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Связь поколений: мы помним</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#hero" class="logo">Связь поколений</a>
+    <nav>
+      <a href="#map">Карта памяти</a>
+      <a href="#timeline">Хроника</a>
+      <a href="#stories">Истории</a>
+      <a href="#dialog">Диалог</a>
+      <a href="#add">Добавить</a> <!-- ДОБАВИТЬ ЭТУ СТРОКУ -->
+    </nav>
+  </div>
+</header>
+
+<section id="hero" class="hero">
+  <div class="container">
+    <h1>Связь поколений: мы помним</h1>
+    
+    <!-- ВСТАВЬТЕ ТЕКСТ СЮДА -->
+    <p class="lead">
+      <strong>Пока мы помним — они живы.</strong><br><br>
+      Связь поколений — это мост. И мы строим его прямо сейчас.
+      С одной стороны — великий подвиг тех, кто ценой жизни подарил нам мирное небо.
+      С другой — мы, их потомки, наследники великой Победы. Этот мост нельзя сжечь или забыть.
+      Наш проект создан для того, чтобы подвиг каждого героя обрел голос, а память о нем стала бессмертной в цифровом мире.
+      Мы собираем истории семей по крупицам, чтобы через 10, 20 и 50 лет правнуки Победы могли сказать: «Мы знаем. Мы помним. Мы гордимся».
+      Каждая точка на нашей интерактивной карте — это чья-то судьба, чье-то мужество и наша общая история.
+      Нажмите на нее, чтобы прикоснуться к прошлому и понять, ради чего стоит жить дальше.
+    </p>
+    
+    <a href="#map" class="btn">Открыть карту памяти →</a>
+  </div>
+</section>
+
+<section id="map" class="section">
+  <div class="container">
+    <h2>Карта памяти</h2>
+    <p class="section-sub">Нажмите на метку, чтобы прочитать историю.</p>
+
+    <div class="static-map" id="static-map">
+      <img src="belarus.svg" alt="Карта Беларуси" id="map-image">
+      <div id="markers-layer"></div>
+    </div>
+
+    <p class="small map-note">
+      Схематичная карта. Точки показывают примерное расположение мест, связанных с историями.
+    </p>
+  </div>
+</section>
+
+<section id="timeline" class="section section-alt">
+  <div class="container">
+    <h2>Хроника</h2>
+    <p class="section-sub">От войны — к сегодняшнему дню.</p>
+    <div class="timeline-scroll">
+      <div class="timeline" id="timeline-track"></div>
+    </div>
+  </div>
+</section>
+
+<section id="stories" class="section">
+  <div class="container">
+    <h2>Истории</h2>
+    <p class="section-sub">Семейные архивы, которые нельзя забыть.</p>
+    <div class="filters" id="filters">
+      <button class="filter active" data-filter="all">Все</button>
+      <button class="filter" data-filter="фронт">Фронт</button>
+      <button class="filter" data-filter="подполье">Подполье</button>
+      <button class="filter" data-filter="медицина">Медицина</button>
+      <button class="filter" data-filter="семья">Семья</button>
+    </div>
+    <div class="stories-grid" id="stories-grid"></div>
+  </div>
+</section>
+
+<section id="dialog" class="section section-alt">
+  <div class="container">
+    <h2>Как сохранить память?</h2>
+    <p class="section-sub">Практические шаги для каждой семьи.</p>
+    <div class="dialog-grid">
+      <div class="dialog-card">
+        <h3>Шаг 1: Расспросите старших</h3>
+        <ul>
+          <li>Спросите бабушек и дедушек о их родителях.</li>
+          <li>Уточните имена, годы рождения и места службы.</li>
+          <li>Запишите рассказ на диктофон — это станет ценным артефактом.</li>
+        </ul>
+      </div>
+      <div class="dialog-card">
+        <h3>Шаг 2: Изучите архивы</h3>
+        <ul>
+          <li>Найдите награды и старые фотографии.</li>
+          <li>Проверьте данные на сайтах «Память народа» и «Подвиг народа».</li>
+          <li>Отправьте запрос в Национальный архив Республики Беларусь.</li>
+        </ul>
+      </div>
+      <div class="dialog-card">
+        <h3>Шаг 3: Сохраните цифровой след</h3>
+        <ul>
+          <li>Отсканируйте документы и письма.</li>
+          <li>Создайте семейный альбом или стенд в школе.</li>
+          <li>Расскажите историю своего героя на этом сайте.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="add" class="section section-alt">
+  <div class="container">
+    <h2>Добавить историю героя</h2>
+    <p class="section-sub">Станьте частью проекта. Заполните форму, и мы добавим историю вашего предка на карту.</p>
+    
+    <div class="form-container">
+      <iframe 
+        src="https://docs.google.com/forms/d/e/1FAIpQLSf6JrHSnDCVzMCFTWugJINGyehjtfp52GFUgtWGlpEnatnOPg/viewform?embedded=true" 
+        width="100%" 
+        height="4000" 
+        frameborder="0" 
+        marginheight="0" 
+        marginwidth="0">
+        Загрузка…
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 «Связь поколений: мы помним».</p>
+    <p class="small">Источники: Национальный архив Республики Беларусь, Президентская библиотека РБ, семейные архивы.</p>
+  </div>
+</footer>
+
+<!-- Модальное окно для краткой биографии -->
+<div id="bio-modal" class="modal-overlay">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<!-- Подключаем базу данных и скрипт -->
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

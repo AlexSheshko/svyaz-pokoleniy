@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Связь поколений: Герой</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Стили, специфичные только для этой страницы */
+    .hero-page-container { padding: 60px 0; max-width: 900px; margin: 0 auto; }
+    .back-link { display: inline-block; margin-bottom: 30px; color: var(--accent); text-decoration: none; font-weight: bold; }
+    .back-link:hover { text-decoration: underline; }
+    
+    .hero-header { display: flex; gap: 40px; align-items: flex-start; margin-bottom: 40px; }
+    .hero-photo-large { width: 300px; height: 350px; object-fit: contain; background: var(--bg-alt); border-radius: 8px; border: 1px solid var(--border); flex-shrink: 0; }
+    .hero-info h1 { font-size: 2.5rem; color: var(--accent-dark); margin-bottom: 10px; line-height: 1.2; }
+    .hero-info .role { font-size: 1.2rem; color: var(--muted); font-style: italic; margin-bottom: 20px; }
+    .hero-bio-full { font-size: 1.1rem; line-height: 1.8; margin-bottom: 30px; }
+    
+    .descendant-block { background: #fff; border-left: 4px solid var(--accent); padding: 30px; border-radius: 4px; margin-top: 40px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .descendant-block h3 { color: var(--accent-dark); margin-bottom: 15px; font-size: 1.4rem; }
+    .descendant-block p { font-size: 1.05rem; margin-bottom: 10px; }
+    
+    @media (max-width: 768px) {
+      .hero-header { flex-direction: column; }
+      .hero-photo-large { width: 100%; height: auto; aspect-ratio: 4/3; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">Связь поколений</a>
+    <nav><a href="index.html#map">Карта памяти</a></nav>
+  </div>
+</header>
+
+<main class="hero-page-container container" id="hero-content">
+  <!-- Сюда скрипт вставит данные -->
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 «Связь поколений: мы помним».</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="hero.js"></script>
+</body>
+</html>
