@@ -541,3 +541,50 @@ nav a:hover { color: var(--accent); }
     height: 3500px !important; /* На телефонах форма еще длиннее */
   }
 }
+
+/* ===== МОДАЛЬНОЕ ОКНО ДЛЯ УВЕЛИЧЕНИЯ КАРТИНОК ===== */
+.image-modal {
+  display: none; 
+  position: fixed;
+  z-index: 10000;
+  padding-top: 40px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9); /* Темный фон */
+  backdrop-filter: blur(5px); /* Легкое размытие фона */
+}
+
+.image-modal-content {
+  margin: auto;
+  display: block;
+  max-width: 90%;
+  max-height: 90vh; /* Чтобы не вылезало за края экрана */
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 0 30px rgba(255,255,255,0.2);
+  animation: zoomIn 0.3s; /* Плавное появление */
+}
+
+.image-modal-close {
+  position: absolute;
+  top: 15px;
+  right: 35px;
+  color: #f1f1f1;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 10001;
+}
+
+.image-modal-close:hover {
+  color: var(--accent); /* Темнеет до твоего красного при наведении */
+}
+
+/* Анимация появления */
+@keyframes zoomIn {
+  from {transform: scale(0.8); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
