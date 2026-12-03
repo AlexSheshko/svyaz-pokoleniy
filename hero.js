@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
    // Блок с кнопкой-ссылкой на источник
   const sourceHtml = story.source 
-    ? `<a href="${story.source}" target="_blank" class="btn-source">📖 Читать первоисточник ↗</a>` 
+    ? `<a href="${story.source}" target="_blank" rel="noopener noreferrer" class="btn-source">📖 Читать первоисточник ↗</a>` 
     : '';
 
   container.innerHTML = `
